@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .policy-section {
+        padding: 4rem 2rem;
+    }
+
+    .policy-inner {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
+    .policy-header {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+
+    .policy-title {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        color: var(--ink);
+        margin-bottom: 0.5rem;
+    }
+
+    .policy-updated {
+        font-size: 0.85rem;
+        color: var(--ink-muted);
+    }
+
+    .policy-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .policy-block {
+        background: var(--paper-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.5rem 1.75rem;
+    }
+
+    .policy-heading {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .policy-text {
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+        line-height: 1.7;
+        margin-bottom: 0.75rem;
+    }
+
+    .policy-list {
+        margin: 0 0 0.75rem 1.25rem;
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+        line-height: 1.8;
+    }
+
+    .policy-list li { margin-bottom: 0.4rem; }
+
+    .policy-contact {
+        font-style: normal;
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+    }
+
+    .policy-link {
+        color: var(--accent);
+        font-weight: 500;
+    }
+
+    .policy-link:hover { text-decoration: underline; }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="policy-section">
+    <div class="policy-inner">
+        <header class="policy-header">
+            <h1 class="policy-title">Privacy Policy</h1>
+            <p class="policy-updated">Last updated: December 10, 2026</p>
+        </header>
+
+        <div class="policy-content">
+            <section class="policy-block">
+                <h2 class="policy-heading">Data We Collect</h2>
+                <p class="policy-text">
+                    Spendly collects only the information you voluntarily provide when using the app. This includes:
+                </p>
+                <ul class="policy-list">
+                    <li><strong>Account information:</strong> Your name and email address when you register.</li>
+                    <li><strong>Expense data:</strong> The transactions you log — amount, category, date, description, and any notes you add.</li>
+                    <li><strong>Usage data:</strong> Basic interaction data such as login timestamps and feature usage to help us improve the service.</li>
+                </ul>
+                <p class="policy-text">
+                    We do <strong>not</strong> collect your location, contacts, financial account credentials, or any data from third-party sources.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">How We Use Your Data</h2>
+                <p class="policy-text">
+                    Your data is used solely to provide and improve the Spendly experience:
+                </p>
+                <ul class="policy-list">
+                    <li>Creating and maintaining your account.</li>
+                    <li>Storing and displaying your expense records.</li>
+                    <li>Generating category breakdowns and monthly summaries for your view only.</li>
+                    <li>Sending essential service notifications (e.g., password resets, critical updates).</li>
+                </ul>
+                <p class="policy-text">
+                    We do <strong>not</strong> sell your data, use it for advertising, or share it with third parties for marketing purposes.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Data Storage &amp; Security</h2>
+                <p class="policy-text">
+                    All data is stored on servers we control, protected by industry-standard measures:
+                </p>
+                <ul class="policy-list">
+                    <li>Encryption at rest (AES-256) and in transit (TLS 1.2+).</li>
+                    <li>Access limited to authorized personnel on a need-to-know basis.</li>
+                    <li>Regular backups with point-in-time recovery.</li>
+                </ul>
+                <p class="policy-text">
+                    Your expense data remains yours. You can export it at any time from your account settings, and deleting your account permanently removes all associated data within 30 days.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Third-Party Services</h2>
+                <p class="policy-text">
+                    Spendly uses a minimal set of trusted service providers strictly to operate the app:
+                </p>
+                <ul class="policy-list">
+                    <li><strong>Hosting &amp; database:</strong> Cloud infrastructure providers (e.g., AWS, DigitalOcean) for server hosting and managed databases.</li>
+                    <li><strong>Email delivery:</strong> A transactional email service (e.g., SendGrid, Mailgun) for account-related emails only.</li>
+                </ul>
+                <p class="policy-text">
+                    These providers process data on our behalf under data processing agreements and are contractually prohibited from using your data for any other purpose.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Your Rights</h2>
+                <p class="policy-text">
+                    You have control over your information:
+                </p>
+                <ul class="policy-list">
+                    <li><strong>Access &amp; portability:</strong> View and export all your data from the app.</li>
+                    <li><strong>Correction:</strong> Update your profile or expense entries at any time.</li>
+                    <li><strong>Deletion:</strong> Delete your account and all associated data permanently.</li>
+                    <li><strong>Objection:</strong> Opt out of non-essential communications.</li>
+                </ul>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Changes to This Policy</h2>
+                <p class="policy-text">
+                    We may update this policy as the app evolves. Material changes will be communicated via email or an in-app notice at least 30 days before they take effect. Continued use after the effective date constitutes acceptance.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Contact Us</h2>
+                <p class="policy-text">
+                    Questions about this policy or your data? Reach us at:
+                </p>
+                <address class="policy-contact">
+                    <a href="mailto:privacy@spendly.example" class="policy-link">privacy@spendly.example</a>
+                    <br>
+                    Spendly Team
+                </address>
+            </section>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
