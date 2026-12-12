@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .policy-section {
+        padding: 4rem 2rem;
+    }
+
+    .policy-inner {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
+    .policy-header {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+
+    .policy-title {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        color: var(--ink);
+        margin-bottom: 0.5rem;
+    }
+
+    .policy-updated {
+        font-size: 0.85rem;
+        color: var(--ink-muted);
+    }
+
+    .policy-content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .policy-block {
+        background: var(--paper-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-md);
+        padding: 1.5rem 1.75rem;
+    }
+
+    .policy-heading {
+        font-family: var(--font-display);
+        font-size: 1.25rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .policy-text {
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+        line-height: 1.7;
+        margin-bottom: 0.75rem;
+    }
+
+    .policy-list {
+        margin: 0 0 0.75rem 1.25rem;
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+        line-height: 1.8;
+    }
+
+    .policy-list li { margin-bottom: 0.4rem; }
+
+    .policy-contact {
+        font-style: normal;
+        font-size: 0.95rem;
+        color: var(--ink-muted);
+    }
+
+    .policy-link {
+        color: var(--accent);
+        font-weight: 500;
+    }
+
+    .policy-link:hover { text-decoration: underline; }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="policy-section">
+    <div class="policy-inner">
+        <header class="policy-header">
+            <h1 class="policy-title">Terms and Conditions</h1>
+            <p class="policy-updated">Last updated: December 10, 2026</p>
+        </header>
+
+        <div class="policy-content">
+            <section class="policy-block">
+                <h2 class="policy-heading">Acceptance of Terms</h2>
+                <p class="policy-text">
+                    Welcome to Spendly. By accessing or using our personal expense tracking application and website, you agree to be bound by these Terms and Conditions. If you do not agree to all of these terms, please do not use our service.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Use of Service</h2>
+                <p class="policy-text">
+                    Spendly provides a personal finance management tool to help you track expenses, analyze spending patterns, and manage your budget.
+                </p>
+                <ul class="policy-list">
+                    <li>You must provide accurate and complete registration information.</li>
+                    <li>You are responsible for maintaining the security of your account credentials.</li>
+                    <li>You agree not to use the service for any unlawful purpose or in violation of these terms.</li>
+                </ul>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">User Data &amp; Privacy</h2>
+                <p class="policy-text">
+                    Your use of Spendly is also governed by our <a href="{{ url_for('privacy') }}" class="policy-link">Privacy Policy</a>. You retain all rights to the financial data and records you input into the application. We take reasonable technical measures to secure your personal information.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Limitations of Liability</h2>
+                <p class="policy-text">
+                    Spendly is provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied.
+                </p>
+                <ul class="policy-list">
+                    <li>We do not guarantee uninterrupted, secure, or error-free operation of the service.</li>
+                    <li>Spendly is a tracking and organizational tool and does not provide financial, tax, or investment advice.</li>
+                    <li>In no event shall Spendly or its creators be liable for any indirect, incidental, or consequential damages arising out of your use of the application.</li>
+                </ul>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Changes to Terms</h2>
+                <p class="policy-text">
+                    We reserve the right to modify or replace these Terms and Conditions at any time. We will provide notice of significant changes by updating the "Last updated" date above or by sending a notification through the app. Your continued use of Spendly following any changes constitutes your acceptance of the new terms.
+                </p>
+            </section>
+
+            <section class="policy-block">
+                <h2 class="policy-heading">Contact Us</h2>
+                <p class="policy-text">
+                    If you have any questions about these Terms, please contact us at:
+                </p>
+                <address class="policy-contact">
+                    <a href="mailto:support@spendly.example" class="policy-link">support@spendly.example</a>
+                    <br>
+                    Spendly Team
+                </address>
+            </section>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
