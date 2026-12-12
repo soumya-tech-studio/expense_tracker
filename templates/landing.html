@@ -2,6 +2,10 @@
 
 {% block title %}Spendly — Track Every Rupee{% endblock %}
 
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+{% endblock %}
+
 {% block content %}
 
 <section class="hero">
@@ -25,7 +29,7 @@
         <div class="mock-card">
             <div class="mock-card-header">
                 <span class="mock-label">March 2026</span>
-                <span class="mock-total">₹12,450</span>
+                <span class="mock-total">Total ₹12,450</span>
             </div>
             <div class="mock-bars">
                 <div class="mock-bar-row">
